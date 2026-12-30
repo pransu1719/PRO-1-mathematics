@@ -181,7 +181,7 @@ Expectation-Decider-Project/
 
 ## 👨‍💻 Author
 
-**Name:** _Add your name here_  
+**Name:** Pransu Patel  
 **Project:** Expectation Decider Project  
 **Tools:** Python, Pandas, NumPy, Matplotlib  
 **Purpose:** Probability analysis, statistical modeling, and data visualization
